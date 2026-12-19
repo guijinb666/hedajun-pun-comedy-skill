@@ -17,3 +17,6 @@ Thumbs.db
 desktop.ini
 *.tmp
 *.log
+
+# Local-only AI storyboard draft (excluded from repo)
+理发店办卡_120秒AI分镜与提示词.md
