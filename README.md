@@ -22,7 +22,7 @@
    - 内置强制 `Step 0 → Step 5` 创作流水线（**先建谐音词根矩阵表，再搭五段骨架写双轨剧本**）、反抄袭力学迁移表，以及交付前 **10 项红线自查门禁**。
 
 4. **完整实战验证范例**
-   - **标杆剧本范例**：[《健身办卡（高浓度全链路谐音终极版）》](./.agents/skills/hedajun-pun-comedy-script/examples/gym-membership-script.md)（130 秒，含 11 组明面/隐性台词谐音 + 18 条脑内无声 `*` 花字谐音 + U 型锁物理闭环）。
+   - **标杆剧本范例**：[《健身办卡（高浓度全链路谐音终极版）》](./健身办卡_高浓度谐音梗剧本范例.md)（130 秒，含 11 组明面/隐性台词谐音 + 18 条脑内无声 `*` 花字谐音 + U 型锁物理闭环；Skill 内置副本位于 `.agents/skills/hedajun-pun-comedy-script/examples/gym-membership-script.md`）。
 
 ---
 
@@ -66,6 +66,7 @@
 │               └── gym-membership-script.md       # 标杆范例：《健身办卡》130s 全链路谐音版
 ├── docs/
 │   └── style-distillation-report.md               # 10 部视频完整拆解、7 维度共性与风格手册全文
+├── 健身办卡_高浓度谐音梗剧本范例.md                 # 根目录直达：《健身办卡》130s 全链路谐音剧本
 ├── .gitignore                                     # 屏蔽音视频原素材与本地草稿
 ├── LICENSE                                        # MIT 协议
 └── README.md
