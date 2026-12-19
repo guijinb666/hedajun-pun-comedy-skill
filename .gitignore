@@ -1,0 +1,19 @@
+# Original media files (never commit raw video/audio assets)
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.flv
+*.wmv
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.aac
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.log
